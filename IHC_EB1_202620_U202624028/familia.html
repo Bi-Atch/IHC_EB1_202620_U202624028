@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Palma Contigo - Mi familia</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Seccion header -->
+        <header class="header">
+            <div class="brand">
+                <h2>Ricardo Palma <span>Contigo</span></h2>
+                <p>Mi familia</p>
+            </div>
+            <a href="#" class="btn-ayuda">Ayuda</a>
+        </header>
+
+        <main class="contenido">
+            <!-- Seccion perfiles familiares (Segmento 2: familiar) -->
+            <section class="perfiles">
+                <button class="perfil activo" data-perfil="sofia">
+                    <span class="avatar avatar-1">S</span>Sofía
+                </button>
+                <button class="perfil" data-perfil="mateo">
+                    <span class="avatar avatar-2">M</span>Mateo
+                </button>
+                <button class="perfil" data-perfil="rosa">
+                    <span class="avatar avatar-3">R</span>Abuela Rosa
+                </button>
+                <button class="perfil">
+                    <span class="avatar avatar-agregar">+</span>Agregar
+                </button>
+            </section>
+
+            <!-- Seccion proxima cita del familiar -->
+            <section class="card">
+                <h1 id="tituloCita">Próxima cita de Sofía</h1>
+                <p id="detalleCita">Pediatría · Lunes 15/12 · 4:00 pm · Sede San Isidro</p>
+            </section>
+
+            <!-- Seccion checklist de requisitos -->
+            <section class="card">
+                <h2>Antes de ir</h2>
+                <p class="texto-ayuda"><span id="contador">0</span> de <span id="total">0</span> listos</p>
+                <div class="barra"><div id="barraAvance" class="barra-avance"></div></div>
+                <ul id="listaRequisitos" class="checklist"></ul>
+            </section>
+
+            <!-- Seccion indicaciones oficiales -->
+            <section class="card">
+                <h2>Indicaciones del médico</h2>
+                <p class="texto-ayuda">Actualizado: 05/12/2026</p>
+                <p id="indicaciones">Paracetamol 5 ml cada 8 horas por 3 días. Mucho líquido y reposo.</p>
+                <button id="btnCompartir" class="btn-principal">Compartir enlace oficial</button>
+                <p id="mensajeCompartir" class="mensaje oculto">Enlace copiado. Siempre muestra la versión más reciente.</p>
+            </section>
+        </main>
+
+        <!-- Seccion navegacion inferior -->
+        <nav class="nav-inferior">
+            <a href="index.html">Mis citas</a>
+            <a href="familia.html" class="activo">Mi familia</a>
+            <a href="modo-facil.html">Modo fácil</a>
+        </nav>
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

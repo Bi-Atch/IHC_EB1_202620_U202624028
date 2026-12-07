@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Palma Contigo - Modo fácil</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="modo-facil">
+    <div class="app">
+        <!-- Seccion header -->
+        <header class="header">
+            <div class="brand">
+                <h2>Ricardo Palma <span>Contigo</span></h2>
+                <p>Modo fácil</p>
+            </div>
+            <button id="btnEscuchar" class="btn-escuchar">Escuchar</button>
+        </header>
+
+        <main class="contenido">
+            <h1 class="saludo">Buenos días, Don Jorge</h1>
+
+            <!-- Seccion recordatorio (Segmento 3: adulto mayor) -->
+            <section class="card recordatorio">
+                <p class="texto-ayuda">Recordatorio de hoy</p>
+                <h2>8:00 am · Losartán, 1 pastilla</h2>
+                <button id="btnTomada" class="btn-principal">Ya la tomé</button>
+                <p id="mensajeTomada" class="mensaje oculto">Recordatorio confirmado. Muy bien, Don Jorge.</p>
+            </section>
+
+            <!-- Seccion botones grandes -->
+            <section class="botones-grandes">
+                <a href="#" class="boton-grande"><svg class="icono" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg>Mis citas</a>
+                <a href="#" class="boton-grande"><svg class="icono" viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="8" rx="4"/><line x1="12" y1="8" x2="12" y2="16"/></svg>Mis medicinas</a>
+                <a href="#" class="boton-grande"><svg class="icono" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><line x1="9" y1="12" x2="17" y2="12"/><line x1="9" y1="16" x2="17" y2="16"/></svg>Mis resultados</a>
+                <a href="#" class="boton-grande boton-ayuda"><svg class="icono" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Pedir ayuda</a>
+            </section>
+
+            <!-- Seccion privacidad -->
+            <section class="card privacidad">
+                <p>Su hija <strong>Carmen</strong> puede ver sus citas. Nadie más ve sus resultados.</p>
+                <a href="#">Cambiar</a>
+            </section>
+
+            <button id="btnLlamar" class="btn-llamar">Llamar a una persona</button>
+            <p id="mensajeLlamar" class="mensaje oculto">Un asesor de la clínica le llamará en menos de 5 minutos.</p>
+        </main>
+
+        <!-- Seccion navegacion inferior -->
+        <nav class="nav-inferior">
+            <a href="index.html">Mis citas</a>
+            <a href="familia.html">Mi familia</a>
+            <a href="modo-facil.html" class="activo">Modo fácil</a>
+        </nav>
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

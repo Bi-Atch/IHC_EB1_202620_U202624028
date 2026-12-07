@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Palma Contigo - Mis citas</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Seccion header -->
+        <header class="header">
+            <div class="brand">
+                <h2>Ricardo Palma <span>Contigo</span></h2>
+                <p>Hola, Andrea</p>
+            </div>
+            <a href="#" class="btn-ayuda">Ayuda</a>
+        </header>
+
+        <main class="contenido">
+            <!-- Seccion asistente IA (Segmento 1: paciente trabajador) -->
+            <section class="card asistente">
+                <div class="etiqueta-ia">Asistente con IA</div>
+                <h1>¿Qué sientes hoy?</h1>
+                <p class="texto-ayuda">Cuéntanos con tus palabras y te sugerimos una especialidad. Tú decides al final.</p>
+
+                <div class="campo">
+                    <input type="text" id="sintomas" placeholder="Ej: me duele el estómago">
+                    <button id="btnOrientar" class="btn-secundario">Orientarme</button>
+                </div>
+
+                <div id="resultadoIA" class="resultado-ia oculto">
+                    <p>Te sugerimos:</p>
+                    <h3 id="especialidad">Gastroenterología</h3>
+                    <p id="explicacion" class="texto-ayuda">Estómago y digestión</p>
+                    <div class="acciones">
+                        <button id="btnCambiar" class="btn-borde">Cambiar</button>
+                        <button id="btnPersona" class="btn-borde">Hablar con una persona</button>
+                    </div>
+                    <select id="selectEspecialidad" class="oculto">
+                        <option value="">Elige otra especialidad</option>
+                        <option>Medicina general</option>
+                        <option>Gastroenterología</option>
+                        <option>Cardiología</option>
+                        <option>Traumatología</option>
+                        <option>Dermatología</option>
+                    </select>
+                    <p id="mensajePersona" class="mensaje oculto">Un asesor te llamará en menos de 5 minutos.</p>
+                </div>
+            </section>
+
+            <!-- Seccion filtros por horario -->
+            <section class="filtros">
+                <h2>Citas disponibles</h2>
+                <div class="pastillas">
+                    <button class="pastilla activa" data-franja="todas">Todas</button>
+                    <button class="pastilla" data-franja="manana">Mañana</button>
+                    <button class="pastilla" data-franja="tarde">Tarde</button>
+                    <button class="pastilla" data-franja="noche">Después de 6 pm</button>
+                </div>
+            </section>
+
+            <!-- Seccion lista de citas -->
+            <section class="lista-citas">
+                <article class="card cita" data-franja="manana">
+                    <div class="cita-info">
+                        <h3>Dr. Luis Paredes</h3>
+                        <p class="especialidad-cita">Medicina general</p>
+                        <p>Sede San Isidro · Mañana 8:30 am</p>
+                        <ul class="detalle">
+                            <li>Costo: S/ 80</li>
+                            <li>Tu seguro cubre: 80 %</li>
+                            <li>Traslado aprox.: 20 min</li>
+                        </ul>
+                    </div>
+                    <button class="btn-principal btn-reservar">Reservar</button>
+                </article>
+
+                <article class="card cita" data-franja="tarde">
+                    <div class="cita-info">
+                        <h3>Dra. Carla Rojas</h3>
+                        <p class="especialidad-cita">Medicina general</p>
+                        <p>Sede Miraflores · Tarde 3:00 pm</p>
+                        <ul class="detalle">
+                            <li>Costo: S/ 80</li>
+                            <li>Tu seguro cubre: 80 %</li>
+                            <li>Traslado aprox.: 35 min</li>
+                        </ul>
+                    </div>
+                    <button class="btn-principal btn-reservar">Reservar</button>
+                </article>
+
+                <article class="card cita" data-franja="noche">
+                    <div class="cita-info">
+                        <h3>Dr. Miguel Torres</h3>
+                        <p class="especialidad-cita">Medicina general</p>
+                        <p>Sede San Isidro · Noche 7:15 pm</p>
+                        <ul class="detalle">
+                            <li>Costo: S/ 80</li>
+                            <li>Tu seguro cubre: 80 %</li>
+                            <li>Traslado aprox.: 20 min</li>
+                        </ul>
+                    </div>
+                    <button class="btn-principal btn-reservar">Reservar</button>
+                </article>
+            </section>
+
+            <!-- Seccion confirmacion (estado del sistema) -->
+            <section id="confirmacion" class="card confirmacion oculto">
+                <h2>Cita registrada</h2>
+                <p id="textoConfirmacion"></p>
+                <p>Código: <strong id="codigoCita"></strong></p>
+                <p class="texto-ayuda">Te enviaremos un recordatorio un día antes.</p>
+            </section>
+        </main>
+
+        <!-- Seccion navegacion inferior -->
+        <nav class="nav-inferior">
+            <a href="index.html" class="activo">Mis citas</a>
+            <a href="familia.html">Mi familia</a>
+            <a href="modo-facil.html">Modo fácil</a>
+        </nav>
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
